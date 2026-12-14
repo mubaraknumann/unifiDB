@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-13T18:35:20.886355+00:00",
+  "updated_at": "2026-12-14T20:08:51.494076+00:00",
   "package": "gh/mubaraknumann/unifiDB",
   "cdn": "jsDelivr",
   "metrics": {
     "hits": {
-      "monthly": 1112421,
+      "monthly": 1102612,
       "monthly_formatted": "1.1M",
-      "total": 24379844,
+      "total": 24432707,
       "total_formatted": "24.4M",
-      "rank_overall": 5455,
-      "rank_github": 1968
+      "rank_overall": 5456,
+      "rank_github": 1970
     },
     "bandwidth": {
-      "monthly_bytes": 369046673243,
-      "monthly_formatted": "369.0 GB",
-      "total_bytes": 12597334486168,
+      "monthly_bytes": 365370007413,
+      "monthly_formatted": "365.4 GB",
+      "total_bytes": 12613887680372,
       "total_formatted": "12.6 TB",
-      "rank_overall": 2299,
-      "rank_github": 1286
+      "rank_overall": 2294,
+      "rank_github": 1281
     }
   }
 }
